@@ -8,82 +8,104 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="dots dots-a" aria-hidden="true"></div>
+  <div class="dots dots-b" aria-hidden="true"></div>
+
   <header class="site-header">
-    <a class="brand" href="#top">Harshith Chowdary</a>
+    <a class="brand" href="#top">Harshith<span>.</span></a>
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-pill">Contact</a>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-text">
-        <p class="eyebrow">MSc Web &amp; Data Science · University of Koblenz · Germany</p>
-        <h1>Yarramreddy Harshith Chowdary</h1>
-        <p class="tagline">I build data products with Python, SQL and interactive dashboards — turning raw data into clear, usable tools.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">View projects</a>
+        <p class="eyebrow fade-up">👋 Hello, I’m</p>
+        <h1 class="fade-up delay-1">Yarramreddy<br />Harshith <span class="gradient">Chowdary</span></h1>
+        <p class="typing-line fade-up delay-2">I build <span id="typing" class="typing"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="tagline fade-up delay-3">MSc Web &amp; Data Science student at the University of Koblenz, Germany. I turn raw data into clear, usable tools — from collecting and cleaning data to modelling it and presenting the results.</p>
+        <div class="hero-actions fade-up delay-3">
+          <a class="button primary" href="#projects">View projects →</a>
           <a class="button" href="https://github.com/harshithyarramreddy25-afk" target="_blank" rel="noopener">GitHub profile</a>
         </div>
+        <ul class="stats fade-up delay-3">
+          <li><strong>3</strong><span>featured projects</span></li>
+          <li><strong>700+</strong><span>job postings analysed</span></li>
+          <li><strong>2</strong><span>live demos</span></li>
+        </ul>
       </div>
-      <img class="hero-photo" src="profile.jpg" alt="Portrait of Yarramreddy Harshith Chowdary" />
+      <div class="photo-wrap fade-up delay-2">
+        <span class="ring ring-1" aria-hidden="true"></span>
+        <span class="ring ring-2" aria-hidden="true"></span>
+        <img class="hero-photo" src="profile.jpg" alt="Portrait of Yarramreddy Harshith Chowdary" />
+        <span class="badge badge-a">Python · SQL</span>
+        <span class="badge badge-b">📍 Germany</span>
+      </div>
     </section>
 
     <section id="about" class="section reveal">
-      <h2>About</h2>
+      <p class="section-label">01 · About</p>
+      <h2>About me</h2>
       <p>I am a master’s student in Web and Data Science in Germany. My projects focus on the German job market, semantic matching and business intelligence: collecting data from APIs, cleaning and modelling it, and presenting the results in dashboards people can actually use.</p>
       <p>I am interested in data analytics, business intelligence and applied AI roles, and I learn by building and shipping real projects.</p>
     </section>
 
     <section id="projects" class="section">
+      <p class="section-label">02 · Projects</p>
       <h2>Featured projects</h2>
       <div class="project-grid">
         <article class="card reveal">
+          <div class="card-icon">📊</div>
           <h3>Germany Job Market Analyser</h3>
           <p>Interactive dashboard analysing 700+ data and AI job postings in Germany from the Bundesagentur für Arbeit API, broken down by city, employer and home-office share.</p>
           <ul class="tags"><li>Python</li><li>pandas</li><li>DuckDB</li><li>Streamlit</li><li>REST API</li></ul>
           <p class="card-links">
-            <a href="https://harshithyarramreddy25-afk-germany-job-market-anal-srcapp-9xhuj9.streamlit.app" target="_blank" rel="noopener">Live demo</a>
-            <a href="https://github.com/harshithyarramreddy25-afk/Germany-job-market-analyser" target="_blank" rel="noopener">Source code</a>
+            <a class="pill-link primary" href="https://harshithyarramreddy25-afk-germany-job-market-anal-srcapp-9xhuj9.streamlit.app" target="_blank" rel="noopener">Live demo</a>
+            <a class="pill-link" href="https://github.com/harshithyarramreddy25-afk/Germany-job-market-analyser" target="_blank" rel="noopener">Source code</a>
           </p>
         </article>
 
         <article class="card reveal">
+          <div class="card-icon">🤖</div>
           <h3>German Job Match AI</h3>
           <p>Semantic CV-to-job matching for the German market using multilingual sentence embeddings, so a CV written in English can match German job descriptions by meaning rather than keywords. It also highlights missing skills.</p>
           <ul class="tags"><li>Python</li><li>sentence-transformers</li><li>Streamlit</li><li>NLP</li></ul>
           <p class="card-links">
-            <a href="https://german-job-match-ai.streamlit.app" target="_blank" rel="noopener">Live demo</a>
-            <a href="https://github.com/harshithyarramreddy25-afk/german-job-match-ai" target="_blank" rel="noopener">Source code</a>
+            <a class="pill-link primary" href="https://german-job-match-ai.streamlit.app" target="_blank" rel="noopener">Live demo</a>
+            <a class="pill-link" href="https://github.com/harshithyarramreddy25-afk/german-job-match-ai" target="_blank" rel="noopener">Source code</a>
           </p>
         </article>
 
         <article class="card reveal">
+          <div class="card-icon">🛠️</div>
           <h3>Maintenance BI Pipeline</h3>
           <p>End-to-end business intelligence pipeline on synthetic aircraft maintenance data: ETL automation, data cleaning and validation, star-schema modelling in SQLite, KPI analysis and an interactive Plotly Dash dashboard.</p>
           <ul class="tags"><li>Python</li><li>SQL</li><li>SQLite</li><li>pandas</li><li>Plotly Dash</li></ul>
           <p class="card-links">
-            <a href="https://github.com/harshithyarramreddy25-afk/maintenance-bi-pipeline" target="_blank" rel="noopener">Source code</a>
+            <a class="pill-link" href="https://github.com/harshithyarramreddy25-afk/maintenance-bi-pipeline" target="_blank" rel="noopener">Source code</a>
           </p>
         </article>
       </div>
     </section>
 
     <section id="skills" class="section reveal">
-      <h2>Skills</h2>
+      <p class="section-label">03 · Skills</p>
+      <h2>What I work with</h2>
       <div class="skills-grid">
-        <div><h3>Languages &amp; data</h3><p>Python, SQL, SQLite, DuckDB, pandas, matplotlib</p></div>
-        <div><h3>Dashboards &amp; apps</h3><p>Streamlit, Plotly Dash, HTML, CSS, JavaScript</p></div>
-        <div><h3>Data engineering</h3><p>ETL pipelines, data cleaning and validation, star-schema modelling, KPI analysis</p></div>
-        <div><h3>Applied AI</h3><p>Multilingual sentence embeddings, semantic search and matching, REST APIs</p></div>
+        <div><h3>🐍 Languages &amp; data</h3><p>Python, SQL, SQLite, DuckDB, pandas, matplotlib</p></div>
+        <div><h3>📈 Dashboards &amp; apps</h3><p>Streamlit, Plotly Dash, HTML, CSS, JavaScript</p></div>
+        <div><h3>🔧 Data engineering</h3><p>ETL pipelines, data cleaning and validation, star-schema modelling, KPI analysis</p></div>
+        <div><h3>🧠 Applied AI</h3><p>Multilingual sentence embeddings, semantic search and matching, REST APIs</p></div>
       </div>
     </section>
 
-    <section id="contact" class="section reveal">
-      <h2>Contact</h2>
+    <section id="contact" class="section contact reveal">
+      <p class="section-label">04 · Contact</p>
+      <h2>Let’s connect</h2>
       <p>Based in Germany. The best way to reach me is through GitHub — feedback and collaboration are welcome.</p>
       <p><a class="button primary" href="https://github.com/harshithyarramreddy25-afk" target="_blank" rel="noopener">@harshithyarramreddy25-afk on GitHub</a></p>
     </section>
